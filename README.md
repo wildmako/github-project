@@ -1,4 +1,4 @@
-# Simple Number Calculator
+# Basic Calculator
 
 print("Welcome to the Number Calculator!")
 
@@ -6,7 +6,7 @@ print("Welcome to the Number Calculator!")
 num1 = float(input("Enter the first number: "))
 num2 = float(input("Enter the second number: "))
 
-# Perform calculations
+# Execute the calculations
 print("\nResults:")
 print("Addition:", num1 + num2)
 print("Subtraction:", num1 - num2)
